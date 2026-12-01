@@ -87,7 +87,7 @@ exclude_also = ["if __name__ == .__main__.:"]
 
 [dependency-groups]
 docs = [
-    "zensical==0.1.0",
+    "zensical==0.1.4",
 ]
 
 # The shape of the code, checked by scripts/structure.py and held by the
